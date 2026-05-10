@@ -1,0 +1,4 @@
+These results were gotten using:/Šos rezultātus ieguva izmantojot:
+rez1 - integer model, 2m parameters, top-k=10, temperature=1
+rez2 - byte model, 1m parameters, top-k=none, temperature=1
+rez3 - integer model, 1.5 parameters, top-k=none, temperature=1
